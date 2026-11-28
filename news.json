@@ -1,62 +1,54 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "note": "",
   "items": [
     {
-      "id": "2026-11-28-pokemon-newseason",
+      "id": "2026-11-29-seed-zero",
       "category": "other",
-      "title": "アニメ『ポケットモンスター』ワンダーボヤージュ編は残り3話、2027年10月から新シーズン",
-      "summary": "リコとロイの冒険の続きは新シーズンで描かれる。30周年記念番組の放送も決まった。",
+      "title": "『機動戦士ガンダムSEED FREEDOM ZERO』2027年1月15日公開、本予告が初公開",
+      "summary": "全国360館以上で公開。フリーダム強奪事件から始まり、シンの苦悩と激闘が描かれる。主題歌は西川貴教さんと小室哲哉さん、EDはSee-Saw。",
       "sourceName": "まんたんウェブ",
-      "url": "https://mantan-web.jp/article/20261127dog00m200089000a.html"
+      "url": "https://mantan-web.jp/article/20261128dog00m200024000a.html"
     },
     {
-      "id": "2026-11-28-karen-ogre",
-      "category": "pickup",
-      "title": "『業物語 かれんオウガ』は大みそかに放送、主題歌は紫今さん",
-      "summary": "〈物語〉シリーズ オフ＆モンスターシーズンの新エピソードで、12月31日21時から放送。阿良々木火憐の山ごもりを描き、第1弾PVと第2弾ビジュアルが公開された。",
-      "sourceName": "アニメハック",
-      "url": "https://anime.eiga.com/news/127970/"
-    },
-    {
-      "id": "2026-11-28-kazetsugu",
-      "category": "pickup",
-      "title": "新選組オリジナルアニメ『風を継ぐもの』は2027年1月10日放送開始",
-      "summary": "CBCテレビ・TBS系の「アガルアニメ」枠で放送。新しいPVでは、くるりと羊文学によるOP「風を継ぐもの」とED「涙の川」が聴ける。",
+      "id": "2026-11-29-lona",
+      "category": "other",
+      "title": "WIT STUDIOのオリジナルアニメ『LONA』は2027年4月から放送",
+      "summary": "野木亜紀子さんが原案・脚本を手がけ、MBS・TBS系「スーパーアニメイズムTURBO」で放送。寿美菜子さん、永瀬アンナさん、和泉風花さんに加え、野島裕史さん、千葉翔也さん、諏訪部順一さんらの出演が発表された。",
       "sourceName": "まんたんウェブ",
-      "url": "https://mantan-web.jp/article/20261126dog00m200106000a.html"
+      "url": "https://mantan-web.jp/article/20261127dog00m200064000a.html"
     },
     {
-      "id": "2026-11-28-hinagiku",
+      "id": "2026-11-29-kagejitsu-movie",
       "category": "other",
-      "title": "湯浅政明監督の劇場アニメ『ひな菊の人生』は2027年公開",
-      "summary": "吉本ばななさんの小説を初めてアニメ化。湯浅監督が立ち上げたスタジオ「ame pippin」の劇場作品第1弾で、幼いころのキャラクターは奈良美智さんの原作挿画をもとにしている。本編カットも初公開された。",
-      "sourceName": "アニメハック",
-      "url": "https://anime.eiga.com/news/127953"
-    },
-    {
-      "id": "2026-11-28-nekotoryu2",
-      "category": "other",
-      "title": "『猫と竜』第2期は2027年1月放送、追加キャストに日野聡さん、小西克幸さんら",
-      "summary": "岩井映美里さん、潘めぐみさん、朝井彩加さん、波多野翔さんも出演する。",
-      "sourceName": "まんたんウェブ",
-      "url": "https://mantan-web.jp/article/20261127dog00m200070000a.html"
-    },
-    {
-      "id": "2026-11-28-iruma-mafia",
-      "category": "other",
-      "title": "『魔入りました！入間くん if 魔フィア』OP主題歌はGeroさんの「アングラ」",
-      "summary": "2027年1月4日放送開始。サリバン役の黒田崇矢さん、アイム役の田丸篤志さんも本編から続投する。",
+      "title": "劇場版『陰の実力者になりたくて！ Lost Echoes』は2027年5月公開、海外ではHIDIVEが配給",
+      "summary": "メインビジュアルと新しい予告が公開され、監督は引き続き中西和也さんが務める。",
       "sourceName": "AniTrendz",
-      "url": "https://anitrendz.net/news/2026/11/27/welcome-to-demon-school-iruma-kun-irumafia-edition-reveals-opening-theme-song/"
+      "url": "https://www.anitrendz.com/news/2026/11/28/hidive-licenses-the-eminence-in-shadow-lost-echoes-for-2027-release"
     },
     {
-      "id": "2026-11-28-akaneko2",
+      "id": "2026-11-29-godzilla-oscar",
       "category": "other",
-      "title": "『ラーメン赤猫』第2期は2027年1月10日放送開始、主題歌入りの新PVが公開",
-      "summary": "OPはRIKONさんの「帰っておいで」、EDはHana Hopeさんの「灯り。」。",
+      "title": "『ゴジラ－0.0』がアカデミー賞視覚効果部門のファイナリスト20作品に",
+      "summary": "前作『ゴジラ－1.0』は同部門で受賞しており、2作続けての受賞に期待が集まる。",
+      "sourceName": "アニメハック",
+      "url": "https://anime.eiga.com/news/127962/"
+    },
+    {
+      "id": "2026-11-29-conan-31",
+      "category": "other",
+      "title": "『名探偵コナン』アニメ30周年企画「三十一島の殺人」が12月に3週連続放送",
+      "summary": "コナン史上初の視聴者参加型ミステリーで、“AIコナンくん”が推理を採点する。12月12日から。",
+      "sourceName": "まんたんウェブ",
+      "url": "https://mantan-web.jp/article/20261127dog00m200097000a.html"
+    },
+    {
+      "id": "2026-11-29-noasenpai",
+      "category": "other",
+      "title": "『のあ先輩はともだち。』2027年放送、ティザーPVが公開",
+      "summary": "ゲーム会社で働く理仁と、アートディレクターののあ先輩の関係を描くラブコメ。監督は柳伸亮さん、制作はfeel.。",
       "sourceName": "AniTrendz",
-      "url": "https://anitrendz.net/news/2026/11/27/ramen-akaneko-season-2-spotlights-opening-ending-theme-songs-in-new-trailer/"
+      "url": "https://anitrendz.net/news/2026/11/28/noa-senpai-wa-tomodachi-reveals-teaser-trailer/"
     }
   ]
 }
