@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "note": "",
+  "items": [
+    {
+      "id": "2026-12-01-eva-netflix",
+      "category": "other",
+      "title": "『ヱヴァンゲリヲン新劇場版』4作品がNetflixで12月18日から世界配信",
+      "summary": "『序』『破』『Q』『シン・エヴァンゲリオン劇場版』の4作品がそろって配信される。",
+      "sourceName": "まんたんウェブ",
+      "url": "https://mantan-web.jp/article/20261130dog00m200030000a.html"
+    },
+    {
+      "id": "2026-12-01-kitaro5",
+      "category": "other",
+      "title": "『ゲゲゲの鬼太郎』第5期20周年の新作短編「帰ってきたゲゲゲの鬼太郎 百壱物語」が2027年秋に公開",
+      "summary": "第5期の“100話の先”を描く新作で、鬼太郎役は高山みなみさんが続投。第5期を手がけたスタッフが再び集まり、ティザームービーとビジュアルも公開された。",
+      "sourceName": "アニメハック",
+      "url": "https://anime.eiga.com/news/127975/"
+    },
+    {
+      "id": "2026-12-01-mahoyo-7oku",
+      "category": "other",
+      "title": "劇場版『魔法使いの夜』興行収入7億円を突破",
+      "summary": "観客動員は44万人。11月20日の公開から続編の制作も決まっている。",
+      "sourceName": "まんたんウェブ",
+      "url": "https://mantan-web.jp/article/20261130dog00m200050000a.html"
+    },
+    {
+      "id": "2026-12-01-tenseielf-abema",
+      "category": "other",
+      "title": "『魔術を極めて旅に出た転生エルフ』ABEMAで地上波より1週間早く独占配信",
+      "summary": "主人公リースを山下大輝さんが演じ、下野紘さん、緒方恵美さんらも出演する。",
+      "sourceName": "ザテレビジョン",
+      "url": "https://thetv.jp/news/detail/1462339"
+    },
+    {
+      "id": "2026-12-01-cr-animenights",
+      "category": "pickup",
+      "title": "北米のCrunchyroll Anime Nightsで1月の新作アニメ5本を先行上映",
+      "summary": "12月14日にアメリカとカナダの劇場で1夜限りの上映。『気になってる人が男じゃなかった』や『SEKIRO: NO DEFEAT』などが上映される。",
+      "sourceName": "AniTrendz",
+      "url": "https://anitrendz.net/news/2026/11/30/crunchyroll-anime-nights-previews-the-guy-she-was-interested-in-wasnt-a-guy-at-all-more-anime-in-december-2026/"
+    }
+  ]
+}
