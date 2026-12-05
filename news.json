@@ -1,62 +1,70 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "note": "",
   "items": [
     {
-      "id": "2026-12-05-sbr-456",
+      "id": "2026-12-06-conan30",
       "category": "other",
-      "title": "『スティール・ボール・ラン』4th〜6th STAGEは全12話、2027年6月25日からNetflixで配信",
-      "summary": "4th STAGEのティザーPVが公開された。何度進んでも同じ道に戻ってしまう不思議な森で、ジョニィとジャイロが謎の男と出会う。",
-      "sourceName": "まんたんウェブ",
-      "url": "https://mantan-web.jp/article/20261204dog00m200079000a.html"
-    },
-    {
-      "id": "2026-12-05-chiikawa-kouhaku",
-      "category": "other",
-      "title": "『ちいかわ』が紅白歌合戦にスペシャルステージで登場",
-      "summary": "第77回NHK紅白歌合戦の特別企画として、ちいかわ、ハチワレ、うさぎたちがNHKホールに集まり、映画の楽曲を披露する。",
+      "title": "劇場版『名探偵コナン』第30弾『ふたりの名探偵（シャーロック）』の特報映像が公開",
+      "summary": "12月2日にタイトルが発表されたばかりの最新作で、早くも特報がお披露目された。",
       "sourceName": "アニメハック",
-      "url": "https://anime.eiga.com/news/128013"
+      "url": "https://anime.eiga.com/news/128022/"
     },
     {
-      "id": "2026-12-05-sotsual",
+      "id": "2026-12-06-doraemon-backnumber",
       "category": "other",
-      "title": "『卒業アルバムの彼女たち』TVアニメ化決定",
-      "summary": "『義妹生活』の三河ごーすとさんが原作のマンガ。恋愛を経験しないまま大学生になった映画好きの主人公が、映画サークルに入ることから物語が動き出す。",
+      "title": "『映画ドラえもん のび太の蒸気時間車』主題歌はback number",
+      "summary": "ドラえもんたちが上空へ飛び出すポスターも公開され、キャッチコピーは「ぼくらの今は、彼らの夢だった。」。",
+      "sourceName": "まんたんウェブ",
+      "url": "https://mantan-web.jp/article/20261205dog00m200006000a.html"
+    },
+    {
+      "id": "2026-12-06-aipri2",
+      "category": "other",
+      "title": "『おねがいアイプリ』TVアニメ第2期の制作が決定",
+      "summary": "「プリティーシリーズ Crossing Live 2026」で発表された。2月には作品単独の初ライブも開かれる。",
+      "sourceName": "コミックナタリー",
+      "url": "https://natalie.mu/comic/news/701378"
+    },
+    {
+      "id": "2026-12-06-akazukin",
+      "category": "other",
+      "title": "『赤ずきん、旅の途中で死体と出会う。』は2027年1月11日放送開始",
+      "summary": "新しいキービジュアルとPVが公開された。OPはSAKさんの「The Red Hood Knows」、EDはharmoeの「Trick and Treat」。",
       "sourceName": "AniTrendz",
-      "url": "https://anitrendz.net/news/2026/12/04/sotsugyo-album-no-kanojo-tachi-anime-announced/"
+      "url": "https://anitrendz.net/news/2026/12/05/red-riding-hood-a-detective-story-reveals-new-visual-trailer-theme-songs-more-cast-members/"
     },
     {
-      "id": "2026-12-05-mashle3",
+      "id": "2026-12-06-murcielago",
       "category": "other",
-      "title": "『マッシュル-MASHLE-』第3期は2027年1月9日放送開始",
-      "summary": "レモン・アーヴィン（CV.上田麗奈さん）のキャラクターPVが公開された。",
-      "sourceName": "GIGAZINE",
-      "url": "https://gigazine.net/news/20261204-headline"
+      "title": "『MURCIÉLAGO -ムルシエラゴ-』は2027年1月9日放送開始",
+      "summary": "新PVとキービジュアル、主題歌が公開され、大森日雅さんと太地陽子さんの出演も決まった。",
+      "sourceName": "AniTrendz",
+      "url": "https://anitrendz.net/news/2026/12/05/murcielago-reveals-new-trailer-visual-theme-songs-additional-cast/"
     },
     {
-      "id": "2026-12-05-tousin",
+      "id": "2026-12-06-gbc-exhibition",
       "category": "other",
-      "title": "『闘神転生記』2027年にアニメ化決定",
-      "summary": "超特報PVが公開された。",
-      "sourceName": "GIGAZINE",
-      "url": "https://gigazine.net/news/20261204-headline"
+      "title": "『ガールズバンドクライ』特別展がアニメ東京ステーションで開催中",
+      "summary": "等身大のアクリルスタンドや劇中シーンの再現エリアがあり、劇場版のポスターや舞台版の衣装も展示されている。2027年1月31日まで。",
+      "sourceName": "AniTrendz",
+      "url": "https://anitrendz.net/news/2026/12/05/girls-band-cry-hosts-special-exhibition-at-anime-tokyo-station/"
     },
     {
-      "id": "2026-12-05-jojo-arima",
+      "id": "2026-12-06-votoms-hikawa",
       "category": "other",
-      "title": "『スティール・ボール・ラン』と有馬記念のコラボ「JOJO ARIMA」が決定",
-      "summary": "競馬を舞台にした第7部と有馬記念の、ぴったりな組み合わせが実現する。",
-      "sourceName": "GIGAZINE",
-      "url": "https://gigazine.net/news/20261204-headline"
+      "title": "氷川竜介さんのコラム、『装甲騎兵ボトムズ 灰色の魔女』は“戦争”の現場をメカ戦で真正面から描いた",
+      "summary": "そもそもアニメで「戦争映画」と呼べる作品はあったのか、という問いから作品を読み解いている。",
+      "sourceName": "映画.com",
+      "url": "https://eiga.com/news/20261205/8"
     },
     {
-      "id": "2026-12-05-sispri25",
+      "id": "2026-12-06-trend-week8",
       "category": "other",
-      "title": "『シスター・プリンセス』放送25周年でアニメ全39話をYouTubeで無料公開",
-      "summary": "2001年の全26話と、2002年の『Re Pure』全13話を2027年1月4日まで一挙公開。サントラとボーカルアルバムのサブスク配信も始まった。",
-      "sourceName": "ファミ通.com",
-      "url": "https://www.famitsu.com/article/202612/96211"
+      "title": "秋アニメ人気ランキング第8週、『惚れ魔女』が4位に返り咲き",
+      "summary": "『アオのハコ』第2期が9位、『生徒会にも穴はある！』が10位でトップ10に戻ってきた。",
+      "sourceName": "AniTrendz",
+      "url": "https://anitrendz.net/news/2026/12/05/fall-2026-anime-trending-chart-recap-week-8/"
     }
   ]
 }
