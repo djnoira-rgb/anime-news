@@ -1,86 +1,54 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "note": "",
   "items": [
     {
-      "id": "2026-12-11-tsumiki",
+      "id": "2026-12-12-kusuriya-movie",
+      "category": "other",
+      "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』12月11日公開、IMAX版も同時上映",
+      "summary": "シリーズ初の劇場版が公開。5年前に亡くなったのに生きているように美しい妃の遺体の謎を解くため、猫猫は壬氏に連れられ南の地・未南州へ向かう。IMAX版も通常版と同じ日に公開され、入場特典は第4弾まで予定されている。",
+      "sourceName": "アニメハック",
+      "url": "https://anime.eiga.com/news/128002/"
+    },
+    {
+      "id": "2026-12-12-black-night-parade",
+      "category": "other",
+      "title": "中村光『ブラックナイトパレード』2027年TVアニメ化 浦和希＆中村悠一が出演",
+      "summary": "主人公・日野三春役は浦和希、謎の男・クネヒト役は中村悠一。監督は浜名孝行、制作はライデンフィルム。ティザービジュアルとティザーPVも公開された。",
+      "sourceName": "WEBザテレビジョン",
+      "url": "https://thetv.jp/news/detail/1466880/"
+    },
+    {
+      "id": "2026-12-12-re-fragments",
       "category": "pickup",
-      "title": "『尾守つみきと奇日常。』2027年TVアニメ化 制作はA-1 Pictures",
-      "summary": "アニプレックスの“謎の足元画像”の正体は、週刊少年サンデー連載の森下みゆ『尾守つみきと奇日常。』のTVアニメ化だった。監督は柴田裕介、シリーズ構成は米内山陽子、キャラクターデザインは森田莉奈。尾守つみき役は橘めい、真層友孝役は梅田修一朗で、ティザーPVでは2人の声も聴ける。",
-      "sourceName": "コミックナタリー",
-      "url": "https://natalie.mu/comic/news/702002"
+      "title": "『バイオハザード』9本のアニメアンソロジー「Resident Evil Fragments」発表",
+      "summary": "The Game Awards 2026で発表。シリーズ0〜ヴィレッジにまつわる9つの物語を、MAPPA、WIT STUDIO、Orangeなど国内外の9スタジオが1話ずつ手がける。2027年展開予定。",
+      "sourceName": "Anime Corner",
+      "url": "https://animecorner.me/resident-evil-announces-animated-anthology-by-mappa-wit-studio-orange-and-six-other-studios-for-2027/"
     },
     {
-      "id": "2026-12-11-jojo15",
+      "id": "2026-12-12-tensei-majo",
       "category": "other",
-      "title": "アニメ『ジョジョの奇妙な冒険』が2027年に15周年 記念ロゴとティザーPV公開",
-      "summary": "2012年に始まったアニメシリーズが2027年に15周年。歴代主人公が登場するティザーPVと特設サイトが公開され、今後さまざまな企画が展開される。『スティール・ボール・ラン』4th-6th STAGEは2027年6月25日からNetflixで配信。",
+      "title": "『転生魔女は滅びを告げる』2027年TVアニメ化",
+      "summary": "引きこもり魔女が世界の命運を引き寄せる異世界ファンタジー。監督は佐藤道拓、シリーズ構成は米村正二、制作はアトリエププリエ。ティザービジュアルが公開された。",
+      "sourceName": "アニメ！アニメ！（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/20e1a75dc6142c83136bdee2458f80ebe9133ec1"
+    },
+    {
+      "id": "2026-12-12-nisemono-renkin",
+      "category": "other",
+      "title": "『ニセモノの錬金術師』2027年にTVアニメ放送",
+      "summary": "インディーズ作品として話題を集めた杉浦次郎原作のマンガがTVアニメ化。2027年放送でビジュアルも公開された。",
       "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/article/20261210dog00m200018000a.html"
+      "url": "https://mantan-web.jp/article/20261210dog00m200101000a.html"
     },
     {
-      "id": "2026-12-11-toho-countdown",
+      "id": "2026-12-12-aikatsu-stars",
       "category": "other",
-      "title": "TOHO animationで謎のカウントダウン 12月14日0時に情報解禁",
-      "summary": "TOHO animationのサイトに新作情報とみられるカウントダウンが登場。関連Xアカウント「HELLGATE_NARAKU」や「週刊少年ジャンプ」公式Xにも十字・月・太陽のような紋章の映像が投稿されている。",
+      "title": "11年ぶり新作劇場版『アイカツスターズ！～星々のProgress～』に≠MEの3人が出演",
+      "summary": "10周年プロジェクトの新作劇場版に、≠MEの尾木波菜、鈴木瞳美、永田詩央里が出演決定。",
       "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/article/20261210dog00m200020000a.html"
-    },
-    {
-      "id": "2026-12-11-maydare",
-      "category": "other",
-      "title": "『メイデーア転生物語』アニメ化決定",
-      "summary": "『かくりよの宿飯』の友麻碧による富士見L文庫の転生ファンタジー小説がアニメ化。原作者は「打ち切りや再書籍化を経た本当に大変な作品」とコメントし、喜びを語った。",
-      "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/article/20261210dog00m200028000a.html"
-    },
-    {
-      "id": "2026-12-11-chiikawa-iffr",
-      "category": "other",
-      "title": "『映画ちいかわ 人魚の島のひみつ』がロッテルダム国際映画祭に出品",
-      "summary": "劇場版『ちいかわ』が第56回ロッテルダム国際映画祭のLimelight部門に選出。海外の映画祭へ進出する。",
-      "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/article/20261210dog00m200022000a.html"
-    },
-    {
-      "id": "2026-12-11-patlabor-file3",
-      "category": "other",
-      "title": "『機動警察パトレイバー EZY』File 3の本予告とビジュアル公開",
-      "summary": "シリーズ最終の第7・8話をまとめた劇場版File 3の本予告が公開。2027年3月5日に劇場公開される。",
-      "sourceName": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/patlabor-ezy-anime-file-3-film-reveals-trailer/.244649"
-    },
-    {
-      "id": "2026-12-11-futsutsuka-c2",
-      "category": "other",
-      "title": "『ふつつかな悪女ではございますが』第2クールは2027年1月10日スタート",
-      "summary": "第2クールの本PVが公開され、OPはyamaの「My SiStar」に決定。新キャスト3名も発表された。",
-      "sourceName": "AniTrendz",
-      "url": "https://anitrendz.net/news/2026/12/10/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-january-10-2027-start/"
-    },
-    {
-      "id": "2026-12-11-votoms-yokoku",
-      "category": "other",
-      "title": "『装甲騎兵ボトムズ 灰色の魔女』12月11日から第2作の次回予告を上映",
-      "summary": "押井守監督の『灰色の魔女』第1作の本編終了後に、2027年公開の第2作の次回予告が流れるように。第1作の興行収入は4億円を突破している。",
-      "sourceName": "ファミ通.com",
-      "url": "https://www.famitsu.com/article/202612/96568"
-    },
-    {
-      "id": "2026-12-11-spirit-circle",
-      "category": "other",
-      "title": "『スピリットサークル』12月27日に第1〜7話を一挙配信",
-      "summary": "水上悟志原作のTVアニメは全18話。12月27日に7話分がまとめて公開され、残りは2027年1月8日から順次配信。故・佐藤竜雄監督の遺作となる。",
-      "sourceName": "AniTrendz",
-      "url": "https://anitrendz.net/news/2026/12/08/spirit-circles-1st-seven-episodes-to-drop-on-december-27-2026/"
-    },
-    {
-      "id": "2026-12-11-spiderverse",
-      "category": "other",
-      "title": "『スパイダーマン：ビヨンド・ザ・スパイダーバース』最終章の予告編公開",
-      "summary": "父を救うため運命に立ち向かうマイルスの最後の戦いを描く予告編が公開。2027年6月18日に日米同時公開。",
-      "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/article/20261208dog00m200083000a.html"
+      "url": "https://mantan-web.jp/article/20261211dog00m200009000a.html"
     }
   ]
 }
