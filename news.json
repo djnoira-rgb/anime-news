@@ -1,38 +1,30 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "note": "",
   "items": [
     {
-      "id": "2026-12-14-kiyoshi",
+      "id": "2026-12-15-kiyoshi-detail",
       "category": "other",
-      "title": "TOHO animationの謎のカウントダウンの正体は『悪祓士のキヨシくん』TVアニメ化",
-      "summary": "「HELLGATE_NARAKU」のカウントダウンで告知されていた新作は、週刊少年ジャンプ連載『悪祓士のキヨシくん』のTVアニメ化だった。PVは12月19日に公開予定。",
-      "sourceName": "Anime Corner",
-      "url": "https://animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19"
+      "title": "『悪祓士のキヨシくん』TVアニメ化 特報は12月19日11時公開",
+      "summary": "臼井彰一が週刊少年ジャンプで連載中の“痛快悪祓士アクション”。暗闇で鋭い眼差しを向ける主人公・祓清のアニメ化決定ビジュアルと、原作者の手書きコメントが公開された。特報はTOHO animationのYouTubeとジャンプフェスタ2027で12月19日に初公開。ジャンプ＋とゼブラックでは1〜3巻が12月31日まで無料。",
+      "sourceName": "コミックナタリー",
+      "url": "https://natalie.mu/comic/news/702637"
     },
     {
-      "id": "2026-12-14-tsugumi",
+      "id": "2026-12-15-yaiba2",
       "category": "other",
-      "title": "『虎鶫 -TSUGUMI PROJECT-』2027年1月7日放送開始 メインPV公開",
-      "summary": "フランス発・日本連載のポストアポカリプスSFが1月7日（木）スタート。メインPVではMiliのOP「SHIMA」の一部が聴ける。",
-      "sourceName": "Animotaku",
-      "url": "https://animotaku.fr/actualite/anime-tsugumi-project-date-sortie-trailer/"
+      "title": "『真・侍伝 YAIBA』第2期「かぐや編」は2027年1月9日から 最新PV公開",
+      "summary": "月の支配者・かぐやが登場し、刃と鬼丸の対決は三つどもえの戦いへ。EDはHoneyWorks meets 兎田ぺこら。読売テレビ・日本テレビ系で毎週土曜午後5時半に放送。",
+      "sourceName": "MANTANWEB",
+      "url": "https://mantan-web.jp/article/20261212dog00m200017000a.html"
     },
     {
-      "id": "2026-12-14-matsurika",
+      "id": "2026-12-15-haruarashi",
       "category": "other",
-      "title": "『茉莉花官吏伝』2027年1月5日放送開始 新ビジュアルとPV公開",
-      "summary": "記憶力抜群の女官・茉莉花（CV:高橋李依）が皇帝・珀陽（CV:島﨑信長）に見出される中華風立身出世ストーリー。放送日が決まり、新ビジュアルとPVも公開された。",
-      "sourceName": "Anime Corner",
-      "url": "https://animecorner.me/tales-of-matsurika-anime-reveals-new-visual-trailer-january-5-premiere"
-    },
-    {
-      "id": "2026-12-14-akaneko2",
-      "category": "other",
-      "title": "『ラーメン赤猫』第2期は2027年1月10日から テレ東系で放送",
-      "summary": "第2期はテレ東系で1月10日（日）17時30分から。BS11でも1月11日から放送される。",
-      "sourceName": "ANIHK",
-      "url": "https://anihk.com/ja/news/ramen-akaneko-season-two-january-10-premiere"
+      "title": "『春の嵐とモンスター』2027年TVアニメ化 制作はセブン・アークス",
+      "summary": "ミツバチミユキのマンガがTVアニメ化。ティザーPVとティザービジュアル、メインキャスト・スタッフが公開された。",
+      "sourceName": "Crunchyroll News",
+      "url": "https://crunchyroll.com/news/latest/2026/12/14/spring-storm-and-monster-tv-anime-announced-for-2027"
     }
   ]
 }
